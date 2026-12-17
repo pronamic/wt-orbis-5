@@ -1,9 +1,9 @@
-=== Orbis 3 ===
+=== Orbis 5 ===
 Contributors: pronamic, remcotolsma, kjtolsma, rubendroogh
 Tags: orbis, intranet
 Requires at least: 6.2
-Tested up to: 4.6
-Stable tag: 3.0.0
+Tested up to: 7.2
+Stable tag: 5.0.0
 
 
 == Changelog ==
