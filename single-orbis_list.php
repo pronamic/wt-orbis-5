@@ -245,7 +245,7 @@ while ( have_posts() ) :
 			<div class="col-md-4">
 				<?php do_action( 'orbis_before_side_content' ); ?>
 
-				<div class="card">
+				<div class="card mb-3">
 					<div class="card-header"><?php esc_html_e( 'Additional Information', 'orbis-5' ); ?></div>
 					<div class="card-body">
 
